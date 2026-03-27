@@ -1,12 +1,155 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="bootstrap.css">
+    <title>Formulário Beyblade</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body { padding: 20px; background-color: #f4f7f6; }
+        .form-container { max-width: 600px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    </style>
 </head>
-<body>
-    <h1>Borlai</h1>
+<body style="background-image: url('css/Beyblade.png');" >
+
+
+<div class="container">
+    <div class="form-container">
+        <h2 class="text-center mb-4 text-primary">Pesquisa: Beyblade Favorito</h2>
+        <form>
+
+            <div class="mb-3">
+                <label for="nomeTreinador" class="form-label">Seu Nome</label>
+                <input type="text" class="form-control" id="nomeTreinador" placeholder="Ex: Tyson Granger" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="beyFavorito" class="form-label">Qual o seu Beyblade favorito?</label>
+                <input type="text" class="form-control" id="beyFavorito" placeholder="Ex: Storm Pegasus" required>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="geracao" class="form-label">Qual sua geração favorita?</label>
+                <select class="form-select" id="geracao">
+                    <option selected disabled>Escolha...</option>
+                    <option value="original">Original (Plástico)</option>
+                    <option value="metal">Metal Saga</option>
+                    <option value="burst">Burst</option>
+                    <option value="x">Beyblade X</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Tipo de Beyblade preferido</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="tipoBey" id="tipoAtk" value="ataque" checked>
+                    <label class="form-check-label" for="tipoAtk">Ataque</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="tipoBey" id="tipoDef" value="defesa">
+                    <label class="form-check-label" for="tipoDef">Defesa</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="tipoBey" id="tipoStamina" value="stamina">
+                    <label class="form-check-label" for="tipoStamina">Stamina</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="tipoBey" id="tipoBal" value="balance">
+                    <label class="form-check-label" for="tipoBal">Equilíbrio (Balance)</label>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="porqe" class="form-label">Por que ele é o melhor?</label>
+                <textarea class="form-control" id="porqe" rows="3" placeholder="Conte a sua melhor batalha..."></textarea>
+            </div>
+
+
+            <div class="d-grid">
+                <button type="submit" class="btn btn-danger btn-lg">Enviar Pesquisa</button>
+<table border="1">
+    <tr>
+        <th>Posição</th>
+        <th>Nome do Beyblade</th>
+        <th>Tipo</th>
+        <th>Destaque</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Rage Longinus</td>
+        <td>Ataque</td>
+        <td>Extremamente poderoso (Sparking)</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Guilty Longinus</td>
+        <td>Ataque</td>
+        <td>Alto poder de destruição</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Vanish Fafnir</td>
+        <td>Resistência</td>
+        <td>Melhor absorção de giro</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Prime Apocalypse</td>
+        <td>Ataque</td>
+        <td>Design icônico e mecânica</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Tempest Dragon</td>
+        <td>Ataque</td>
+        <td>Forte desempenho ofensivo</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Greatest Raphael</td>
+        <td>Equilíbrio</td>
+        <td>Design único e defesa</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Spriggan Requiem</td>
+        <td>Equilíbrio</td>
+        <td>Clássico versátil (Giro Duplo)</td>
+        </tr>
+    <tr>
+        <td>8</td>
+        <td>Brave Valkyrie</td>
+        <td>Ataque</td>
+        <td>Rápido e agressivo</td>
+        </tr>
+    <tr>
+        <td>9</td>
+        <td>Phantom Orion</td>
+        <td>Resistência</td>
+        <td>Rei do giro Metal Fusion</td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>Command Dragon</td>
+        <td>Ataque</td>
+        <td>Marca registrada da era Rise</td>
+        </tr>
+        <h1>
+    Porque Beyblade é tão legal, e também um esporte
+</h1>
+<p>
+    Beyblade é considerado extremamente legal e um verdadeiro esporte, especialmente com a nova geração "Beyblade X", porque evoluiu de um simples brinquedo de infância para uma modalidade competitiva baseada em estratégia, customização e habilidade física, sendo tratada pela fabricante Takara Tomy como "Gear Sports". A legalidade do jogo reside na mistura de física real com a personalização dos peões, onde cada componente — a lâmina de metal (Blade), o mecanismo de altura (Ratchet) e a ponta de desempenho (Bit) — influencia diretamente a performance, permitindo que os jogadores criem combinações únicas para ataque, defesa ou resistência. O aspecto esportivo se consolida através de campeonatos oficiais que exigem um "deck" de três Beyblades diferentes, sem repetição de peças, forçando o "blader" a planejar estratégias contra os tipos de peões do oponente e a se adaptar a diferentes cenários de arena. Diferente da nostalgia, o competitivo moderno foca na consistência, treinando lançamentos específicos, ângulos e força para dominar as regras de pontuação, que incluem o "Spin Finish" (parar o oponente), "Over Finish" (empurrar para fora) ou o dramático "Burst Finish" (desmontar o oponente), valendo pontuações variadas até atingir quatro pontos. Beyblade X aumentou essa emoção com sistemas de trilhos na arena (Xtreme Dash) que tornam as batalhas mais rápidas e impactantes, replicando a ação intensa do anime, o que atrai tanto crianças quanto adultos para um cenário competitivo denso e estratégico que exige reflexo rápido e conhecimento técnico
+</p>
+        </table>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<script src="js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+g
